@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chitralekha — Lata Mangeshkar Digital Archive</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="#home" class="logo" onclick="showPage('home')">
+      <span class="logo-chi">चित्रलेखा</span>
+      <span class="logo-en">Chitralekha</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav id="main-nav">
+      <a href="#" onclick="showPage('home')" class="nav-link active" data-page="home">Home</a>
+      <a href="#" onclick="showPage('archive')" class="nav-link" data-page="archive">Archive by Decade</a>
+      <a href="#" onclick="showPage('thematic')" class="nav-link" data-page="thematic">Thematic Collections</a>
+      <a href="#" onclick="showPage('analysis')" class="nav-link" data-page="analysis">Analysis</a>
+      <a href="#" onclick="showPage('methodology')" class="nav-link" data-page="methodology">Methodology</a>
+      <a href="#" onclick="showPage('about')" class="nav-link" data-page="about">About Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME PAGE -->
+<main>
+<section id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-deco"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">A Digital Humanities Archive</p>
+      <h1 class="hero-title">Chitralekha<br/><span class="hero-sub">Lata Mangeshkar</span></h1>
+      <p class="hero-tagline">Preserving the Voice That Defined an Era</p>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">Chitralekha is a student-curated digital humanities archive documenting the cinematic and cultural legacy of Lata Mangeshkar — the Nightingale of India — through her recorded work spanning six decades of Hindi cinema. This archive presents over 280 songs organised by decade, thematic lens, and collaborative networks, offering researchers, students, and music enthusiasts a structured entry point into one of the most significant bodies of work in South Asian musical history.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('archive')">Explore the Archive</button>
+        <button class="btn-secondary" onclick="showPage('about')">About the Project</button>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <div class="portrait-frame">
+        <div class="portrait-inner">
+          <div class="portrait-text">
+            <p class="portrait-years">1929 — 2022</p>
+            <p class="portrait-name">Lata Mangeshkar</p>
+            <p class="portrait-title">Bharat Ratna</p>
+            <p class="portrait-note">Playback singer whose voice graced over 30,000 songs across multiple languages and five decades of Indian cinema.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="home-stats container">
+    <div class="stat-card">
+      <span class="stat-num">288</span>
+      <span class="stat-label">Songs Catalogued</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-num">5</span>
+      <span class="stat-label">Decades Covered</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-num">60+</span>
+      <span class="stat-label">Films Represented</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-num">30+</span>
+      <span class="stat-label">Composers Featured</span>
+    </div>
+  </div>
+
+  <div class="home-decades container">
+    <h2 class="section-title">Browse by Decade</h2>
+    <div class="decade-grid">
+      <div class="decade-card" onclick="showDecade('1945-1950')">
+        <span class="decade-num">1945–50</span>
+        <span class="decade-era">The Formative Years</span>
+        <p class="decade-blurb">Early recordings that launched a legend — songs from Badi Maa, Mahal, Barsaat and Andaz that marked Lata's extraordinary arrival on the Hindi film scene.</p>
+        <span class="decade-count">46 songs →</span>
+      </div>
+      <div class="decade-card" onclick="showDecade('1951-1960')">
+        <span class="decade-num">1951–60</span>
+        <span class="decade-era">The Golden Age</span>
+        <p class="decade-blurb">A decade of masterpieces — from Awaara and Mughal-e-Azam to Madhumati and Shree 420, Lata's voice defined the emotional texture of Indian cinema's golden era.</p>
+        <span class="decade-count">83 songs →</span>
+      </div>
+      <div class="decade-card" onclick="showDecade('1961-1970')">
+        <span class="decade-num">1961–70</span>
+        <span class="decade-era">The Classical Peak</span>
+        <p class="decade-blurb">Collaborations with the era's greatest composers — Madan Mohan, Naushad, S.D. Burman — produced timeless gems from Guide, Woh Kaun Thi, and Mera Saaya.</p>
+        <span class="decade-count">89 songs →</span>
+      </div>
+      <div class="decade-card" onclick="showDecade('1971-1980')">
+        <span class="decade-num">1971–80</span>
+        <span class="decade-era">Continued Mastery</span>
+        <p class="decade-blurb">From Pakeezah's ethereal thumris to Aandhi's soulful ghazals, Lata navigated the changing soundscape of Hindi cinema with undiminished grace.</p>
+        <span class="decade-count">47 songs →</span>
+      </div>
+      <div class="decade-card" onclick="showDecade('1981-2000s')">
+        <span class="decade-num">1981–2000s</span>
+        <span class="decade-era">The Enduring Legacy</span>
+        <p class="decade-blurb">From Chandni to Veer-Zaara, Lata's collaborations with a new generation of composers demonstrated her extraordinary adaptability across four decades of changing musical sensibilities.</p>
+        <span class="decade-count">23 songs →</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="home-quote container">
+    <blockquote>
+      <p>"Her voice is the eternal melody of Indian cinema."</p>
+      <cite>— Satyajit Ray</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ARCHIVE PAGE -->
+<section id="page-archive" class="page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">Archive by Decade</h1>
+      <p class="page-desc">This archive catalogues Lata Mangeshkar's recorded Hindi film songs from 1945 to the 2000s, organised chronologically by decade. Each entry documents the song's film context, creative collaborators, and cultural significance.</p>
+    </div>
+    <div class="decade-tabs" id="decade-tabs">
+      <button class="tab-btn active" onclick="switchDecade('1945-1950', this)">1945–50</button>
+      <button class="tab-btn" onclick="switchDecade('1951-1960', this)">1951–60</button>
+      <button class="tab-btn" onclick="switchDecade('1961-1970', this)">1961–70</button>
+      <button class="tab-btn" onclick="switchDecade('1971-1980', this)">1971–80</button>
+      <button class="tab-btn" onclick="switchDecade('1981-2000s', this)">1981–2000s</button>
+    </div>
+    <div class="archive-filter">
+      <input type="text" id="search-input" class="search-box" placeholder="Search songs, films, composers…" oninput="filterSongs()" />
+      <span id="result-count" class="result-count"></span>
+    </div>
+    <div class="songs-grid" id="songs-grid"></div>
+  </div>
+</section>
+
+<!-- THEMATIC COLLECTIONS PAGE -->
+<section id="page-thematic" class="page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">Thematic Collections</h1>
+      <p class="page-desc">These curated thematic groupings illuminate recurring emotional, narrative, and cultural themes across Lata Mangeshkar's recorded work, enabling comparative analysis across decades and collaborators.</p>
+    </div>
+    <div class="thematic-grid" id="thematic-grid"></div>
+  </div>
+</section>
+
+<!-- ANALYSIS PAGE -->
+<section id="page-analysis" class="page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">Analysis</h1>
+      <p class="page-desc">Quantitative and qualitative analysis of trends, collaborations, and patterns across Lata Mangeshkar's six-decade career in Hindi cinema.</p>
+    </div>
+    <div class="analysis-content">
+      <div class="analysis-block">
+        <h2>Composer Collaborations</h2>
+        <p>Lata Mangeshkar's most enduring partnerships were with Shankar Jaikishan and Laxmikant-Pyarelal, who account for the largest portion of this archive's entries across multiple decades. With Shankar Jaikishan, she recorded extensively through the 1950s and 60s, producing landmark songs for Chori Chori, Raat Aur Din, and Milan. Laxmikant-Pyarelal became her primary collaborators from the 1960s through the 1980s, offering her a wide tonal range from devotional compositions to romantic ballads and playful folk-inflected numbers.</p>
+        <div class="composer-bars" id="composer-chart"></div>
+      </div>
+      <div class="analysis-block">
+        <h2>Decade-wise Song Distribution</h2>
+        <p>The archive reveals a clear peak in the 1961–1970 period with 89 catalogued songs, reflecting both the volume of Hindi film production in that era and Lata's dominance as the preferred voice for leading heroines. The 1951–60 period is a close second with 83 entries, encompassing the films of Raj Kapoor, Guru Dutt, and Bimal Roy. The 1981–2000s category, with 23 entries, represents selective rather than comprehensive cataloguing, as the archive focuses primarily on the classic period.</p>
+        <div class="decade-bar-chart" id="decade-chart"></div>
+      </div>
+      <div class="analysis-block">
+        <h2>Solo vs. Duet Performances</h2>
+        <p>A significant proportion of the archive's entries are solo performances, underscoring Lata's role as the principal emotional voice of Hindi cinema — giving expression to the inner world of the female protagonist. Her most celebrated duet partners include Mohammed Rafi, Mukesh, Kishore Kumar, and Manna Dey, each bringing distinct timbres that created complementary contrasts with her voice. The archive notes co-singer information for all entries where applicable.</p>
+        <div class="solo-duet-chart" id="solo-chart"></div>
+      </div>
+      <div class="analysis-block">
+        <h2>Lyricist Networks</h2>
+        <p>The lyricists whose words Lata most frequently gave voice to include Shailendra, Hasrat Jaipuri, Anand Bakshi, Shakeel Badayuni, and Majrooh Sultanpuri. This constellation of poets shaped the emotional vocabulary of Hindi film music through the 1950s and 70s. Their verse — drawing on Urdu ghazal traditions, folk poetry, and progressive social themes — found its most expressive vehicle in Lata's voice, creating a synthesis that defined the aesthetic of the era.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METHODOLOGY PAGE -->
+<section id="page-methodology" class="page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">Methodology</h1>
+      <p class="page-desc">This page documents the archival, curatorial, and analytical methods employed in the construction of Chitralekha.</p>
+    </div>
+    <div class="methodology-content">
+      <div class="method-section">
+        <h2>Data Collection</h2>
+        <p>Song metadata was compiled from multiple sources including the Internet Movie Database (IMDb), Bollywood Hungama, and dedicated discography resources. Primary verification was conducted against audio recordings and period film credits wherever accessible. The archive spans five decades of Hindi film music production, with particular depth in the 1945–1975 period representing the classical era of Hindi cinema.</p>
+        <p>Each song entry records: Song Title, Film, Release Year, Composer(s), Lyricist(s), and Co-singer(s). In cases where lyricist information is not reliably documented in secondary sources, entries are marked "Unknown" to signal archival uncertainty rather than obscuring the gap with inference.</p>
+      </div>
+      <div class="method-section">
+        <h2>Archival Principles</h2>
+        <p>This archive follows descriptive rather than evaluative archival principles. The decision to include a song reflects documented archival evidence of its existence and attribution, not aesthetic judgement. We have made deliberate choices to include songs that are less frequently cited in popular accounts — particularly early works from the 1945–1950 period — in order to document the full arc of Lata Mangeshkar's career rather than reinforcing a canonical selection.</p>
+        <p>Thematic categorisation draws on frameworks from feminist film studies, postcolonial musicology, and South Asian cultural studies. Themes are assigned interpretively and should be read as one analytical framework among many possible approaches rather than fixed or exhaustive classifications.</p>
+      </div>
+      <div class="method-section">
+        <h2>Thematic Framework</h2>
+        <p>Songs are organised into six thematic collections: Love and Longing, Devotion and Faith, Separation and Grief, Celebration and Joy, Nature and Seasons, and Social Commentary. These categories are not mutually exclusive — a song may express both spiritual devotion and romantic longing simultaneously — but they provide useful entry points for thematic inquiry.</p>
+        <p>The thematic analysis was developed by the team's thematic analysis lead through close reading of lyric content and compositional mood, with reference to the socio-cultural context of each film's production period.</p>
+      </div>
+      <div class="method-section">
+        <h2>Limitations and Future Work</h2>
+        <p>This archive is a student-led project and does not claim comprehensiveness. Lata Mangeshkar's full discography spans over 30,000 songs across multiple languages — Hindi, Marathi, Bengali, Tamil, Telugu, and many others. This archive focuses exclusively on Hindi film songs and represents a selective sample. Significant gaps remain in the 1980s–2000s cataloguing. Future iterations of this project aim to expand coverage, incorporate audio files where licensing permits, and develop richer metadata including raga identification and tonal analysis.</p>
+      </div>
+      <div class="method-section">
+        <h2>Citation</h2>
+        <p>When referencing this archive in academic work, please cite as:</p>
+        <div class="citation-box">
+          <p>Sinha, A., Rawat, A., Bhardwaj, S., & Thongdok, S. D. (2025). <em>Chitralekha: Lata Mangeshkar Digital Archive</em>. Undergraduate Digital Humanities Project.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="page-about" class="page">
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">About Us</h1>
+      <p class="page-desc">Chitralekha is a student-led digital humanities project developed as a college assignment. Our team shares a deep interest in Hindi film music, archival practice, and the cultural history of South Asian cinema.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-initial">A</div>
+        <div class="team-info">
+          <h3 class="team-name">Aadrea Sinha</h3>
+          <p class="team-role">Project Lead</p>
+          <p class="team-bio">Coordinated the overall architecture of the archive, managed the team's workflow and timeline, and contributed to the site's conceptual framing and written content. Aadrea brought together the project's varied strands into a cohesive scholarly artifact.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-initial">A</div>
+        <div class="team-info">
+          <h3 class="team-name">Akshaya Rawat</h3>
+          <p class="team-role">Archive Curation</p>
+          <p class="team-bio">Led the selection and organisation of songs across all five decades, ensuring the archive represents the breadth and significance of Lata Mangeshkar's recorded work. Akshaya was responsible for the editorial decisions shaping each decade's collection.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-initial">S</div>
+        <div class="team-info">
+          <h3 class="team-name">Sehar Bhardwaj</h3>
+          <p class="team-role">Data &amp; Metadata</p>
+          <p class="team-bio">Compiled, verified, and structured the song metadata across all entries, including composer, lyricist, co-singer, and year information. Sehar developed the data architecture underpinning the archive and documented methodological decisions regarding data gaps and uncertainties.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-initial">S</div>
+        <div class="team-info">
+          <h3 class="team-name">Sonam Dema Thongdok</h3>
+          <p class="team-role">Thematic Analysis</p>
+          <p class="team-bio">Developed the thematic framework for the archive's collections, conducting close readings of lyric content and contextualising songs within the socio-cultural conditions of their production. Sonam's analysis provides the interpretive layer connecting individual songs to broader cultural narratives.</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-acknowledge">
+      <h2>Acknowledgements</h2>
+      <p>We acknowledge with gratitude the scholars, archivists, and enthusiasts whose work on Hindi film music history has informed this project. We are particularly indebted to the written work of Nasreen Munni Kabir, Gregory Booth, and Anna Morcom on the cultural history of Bollywood music. This archive is a learning exercise in digital humanities methods and is not intended for commercial use.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- SONG MODAL -->
+<div id="song-modal" class="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p class="footer-title">Chitralekha — Lata Mangeshkar Digital Archive</p>
+    <p class="footer-sub">A student project in Digital Humanities · 2025</p>
+    <p class="footer-team">Aadrea Sinha · Akshaya Rawat · Sehar Bhardwaj · Sonam Dema Thongdok</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
